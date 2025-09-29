@@ -4,7 +4,7 @@
 
 Hello ! I'm Deniz Berk Bozkurt, Software Developer at Adesso. 🧙🏾‍♂️🧙🏾‍♂️
 <li>  💻 I’m currently working with Java&Spring Boot.</li>
-<li> 🌱 I'm interesting with ; Spring Boot ,React&Js , Django, Hibernate ,Docker</li>
+<li> 🌱 I'm interesting with ; Spring Boot ,RabbitMQ ,React&Js, Hibernate ,Docker,MultiThreading</li>
 <li> 📫 How to reach me: denizberkbozkurt@gmail.com </li>
 
 
